@@ -1,11 +1,1 @@
-Introduction
-
-* Building
-* Dynamic Code Compilation
-* Game Components
-
-
-Internal Tools
-* C-Parser
-* GLSL-Parser
-* Asset Importer
+This is a game engine that I have been working on the side. It might end up being quite unconventional so I will try to frequently update this wiki.
