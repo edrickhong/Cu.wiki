@@ -48,7 +48,7 @@ To install these dependencies on Ubuntu 16.04:
 **Windows:**
 `cmake -G "Visual Studio 15 2017 Win64" ..`
 
-* Go back to your root directory and run either the **build_linux.sh script on Linux** or **build_win32.bat on Windows**. You can build with either make or Visual Studios but the build scripts are required for building the shaders and dynamic code.
+* Go back to your root directory and run either the **build_linux.sh script on Linux** or **build_win32.bat on Windows**. You can build with either make or Visual Studios but the build scripts are required for building the shaders and dynamic code. The first time, you will have to run the build script again because the shader meta data compiler isn't build yet and will need to be run again to use it.
 
 # Additional
 In order to get the CMDLINE asset importer working, you have to copy **assimp-vc140-mt.dll** to the same directory as the importer executable (**bin/** on Linux, **bin\<Debug/Release>** on Windows). **assimp-vc140-mt.dll** can be found in the **extlib** folder
