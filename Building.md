@@ -1,1 +1,59 @@
-Building
+# Introduction
+An outline of how to get the project building on your machine. The supported platforms are Linux and Windows.
+
+The **root** directory in this case refers to the root of the project directory
+
+Text enclosed in **<>** is a variable that is specific to your setup (**EG:** the project directory location)
+
+When given **<A/B>**, it means to choose either one that is relevant to your case (A or B)
+
+**NOTE(LINUX): For AMD cards, I mainly test against the AMDVLK driver**
+
+**NOTE(LINUX): Currently only supporting Ubuntu 16.04 and above**
+
+**NOTE(Windows): The Windows build_win32.bat script assumes that Visual Studios is installed in the default C: drive and directory. If this is not the case, edit the line with vcvarsall.bat to reflect that of your machine's** 
+
+# Tools Required
+* Git (For Windows, make sure it is installed in your PATH)
+* CMake (For Windows, make sure it is installed in your PATH. Version 3.7.2 or above required)
+* Visual Studio 2017 or above (Windows)
+* Vulkan SDK
+
+* Clang (Linux)
+* Alsa Dev Headers (Linux)
+* X11 Dev Headers (Linux)
+* Wayland Dev Headers (Linux)
+* Assimp Lib (Linux)
+
+To install these dependencies on Ubuntu 16.04:
+
+`sudo apt-get install cmake libassimp-dev assimp-utils clang libasound2-dev libx11-dev libwayland-client0 libwayland-dev`
+
+# Build Steps
+* Git clone the project
+* Download the assets from this link:[assets](https://drive.google.com/open?id=1-fYLmqjXolmzyQIkIVe1k43eGca5SdlX)
+* Enter the root of the project directory
+* Create directories: **Make** and **bin**
+* Uncompress the asset file you downloaded into the root of the project directory
+* Make a copy of **RefCMakeLists.txt** and rename it to **CMakeLists.txt**
+* Open a terminal and enter the **Make** directory (**Windows**: Copy the path from your file browser and enter the following)
+
+`cd /d <path to root. Right clicking will paste at cursor>`
+
+* Now enter the respective cmake command
+
+**Linux:**
+`cmake ..`
+
+**Windows:**
+`cmake -G "Visual Studio 15 2017 Win64" ..`
+
+* Go back to your root directory and run either the **build_linux.sh script on Linux** or **build_win32.bat on Windows**. You can build with either make or Visual Studios but the build scripts are required for building the shaders and dynamic code.
+
+# Additional
+In order to get the CMDLINE asset importer working, you have to copy **assimp-vc140-mt.dll** to the same directory as the importer executable (**bin/** on Linux, **bin\<Debug/Release>** on Windows). **assimp-vc140-mt.dll** can be found in the **extlib** folder
+
+You will notice that the asset pack you downloaded also creates a OBJ.comp file. That is the file containing game object data. You can move this to the same location as the engine executable to load the game objects in the file (**bin/** on Linux, **bin\<Debug/Release>** on Windows) 
+
+NOTE(**Windows**): You will want to change the **Working Directory** of the executable for Visual Studio setups. In your **Solution Explorer**, right click on the solution and select **Properties > Configuration Properties > Debugging > Working Directory**. Change it to **bin\<Debug/Release>**  
+
