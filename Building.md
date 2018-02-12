@@ -31,10 +31,10 @@ To install these dependencies on Ubuntu 16.04:
 
 # Build Steps
 * Git clone the project
-* Download the assets from this link:[assets](https://drive.google.com/open?id=1-fYLmqjXolmzyQIkIVe1k43eGca5SdlX)
 * Enter the root of the project directory
+* Download the assets from this link:[assets](https://drive.google.com/open?id=1-fYLmqjXolmzyQIkIVe1k43eGca5SdlX)
+* Uncompress the asset file you downloaded. It should contain an **rsrc folder** and an **OBJ.comp** file. Move the **rsrc folder** to the root of the project
 * Create directories: **Make** and **bin**
-* Uncompress the asset file you downloaded into the root of the project directory
 * Make a copy of **RefCMakeLists.txt** and rename it to **CMakeLists.txt**
 * Open a terminal and enter the **Make** directory (**Windows**: Copy the path from your file browser and enter the following)
 
