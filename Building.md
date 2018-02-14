@@ -54,7 +54,7 @@ To install these dependencies on Ubuntu 16.04:
 
 You will notice that the asset pack you downloaded also contains an **OBJ.comp** file. That is the file containing game object data. You can move this to the same location as the engine executable to load the game objects in the file (**bin/** on Linux, **bin\\<Debug/Release>** on Windows)
 
- **NOTE(Windows):**In order to get the CMDLINE asset importer working, you have to copy **assimp-vc140-mt.dll** to the same directory as the importer executable (**bin\\<Debug/Release>**). **assimp-vc140-mt.dll** can be found in the **extlib** folder
+ **NOTE(Windows):**In order to get the CMDLINE asset importer working, you have to copy **assimp-vc140-mt.dll** to the same directory as the importer executable (**bin\\<Debug/Release>**). **assimp.dll** can be found in the **extlib** folder
 
 **NOTE(Windows)**: You will want to change the **Working Directory** of the executable for Visual Studio setups. In your **Solution Explorer**, right click on the solution and select **Properties > Configuration Properties > Debugging > Working Directory**. 
 Change it to **bin\\<Debug/Release>**  
