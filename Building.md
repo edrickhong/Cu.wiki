@@ -27,7 +27,7 @@ When given **<A/B>**, it means to choose either one that is relevant to your cas
 * Wayland Dev Headers (Linux)
 * Assimp Lib (Linux)
 
-To install these dependencies on Ubuntu 16.04:
+To install these dependencies on Ubuntu 16.04(Vulkan SDK and git are not included):
 
 `sudo apt-get install cmake libassimp-dev assimp-utils clang libasound2-dev libx11-dev libwayland-client0 libwayland-dev`
 
