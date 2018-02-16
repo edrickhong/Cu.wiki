@@ -11,6 +11,8 @@ When given **<A/B>**, it means to choose either one that is relevant to your cas
 
 **NOTE(LINUX):** Currently only supporting Ubuntu 16.04 and above
 
+**NOTE(Windows):** I realize most people on Windows are not used to navigating their file directories on the commandline. Here's a small tip, clicking the address bar in the **File Explorer** and entering **cmd** will open the command prompt in that directory
+
 **NOTE(Windows):** The Windows **build_win32.bat** script assumes that Visual Studios is installed in the **default C: drive and directory**. If this is not the case, edit the line with vcvarsall.bat to reflect that of your machine's
 
 # Tools Required
