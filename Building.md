@@ -37,7 +37,7 @@ To install these dependencies on Ubuntu 16.04(Vulkan SDK and git are not include
 `git clone https://github.com/edrickhong/Cu`
 
 * Enter the root of the project directory
-* Download the assets from [here](https://drive.google.com/open?id=1V7ootcrlyJ8TpX_freUOeqpIYxWkirhP)
+* Download the assets from [here](https://drive.google.com/file/d/1l1TXOgOiO2f7MvgEg5Z_g0JwlinsWC7C/view?usp=sharing)
 * Uncompress the asset file you downloaded. It should contain an **extlib folder**,**rsrc folder** and an **OBJ.comp** file. Move the **rsrc folder** and **extlib folder** to the root of the project
 * Create directories: **Make** and **bin**
 * Make a copy of **RefCMakeLists.txt** and rename it to **CMakeLists.txt**
