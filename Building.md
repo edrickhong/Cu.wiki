@@ -55,6 +55,8 @@ To install these dependencies on Ubuntu 16.04(Vulkan SDK and git are not include
 
 * Go back to your root directory and run either the **build_linux.sh script on Linux** or **build_win32.bat on Windows**. You can build with either make or Visual Studios but the build scripts are required for building the shaders and dynamic code. The first time, you will have to run the build script again because the shader meta data compiler isn't build yet and will need to be run again to use it.
 
+**NOTE(Linux):** The script assumes you will be using a chroot environment to build the project. To perform a standard build, edit the build script. The option is commented out in the script. To learn how to setup the build environment, click [here](Build_Environment)
+
 # Additional
 
 You will notice that the asset pack you downloaded also contains an **OBJ.comp** file. That is the file containing game object data. You can move this to the same location as the engine executable to load the game objects in the file (**bin/** on Linux, **bin\\<Debug/Release>** on Windows)
