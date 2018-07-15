@@ -11,8 +11,8 @@ Create a config file for your environment in /etc/schroot/chroot.d/*insert file 
 Write this into the file:
 
 `
-[xenial] #name of environment
-description=Ubuntu xenial 16.04
+[xenial] #name of environment  
+description=Ubuntu xenial 16.04  
 directory=/var/chroot/xenial #path to environment
 root-users=*insert your user here* #users who can enter without root
 type=directory
