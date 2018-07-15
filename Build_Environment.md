@@ -4,19 +4,22 @@ First, you will need to install deboostrap and schroot
 `sudo apt-get install debootstrap schroot `
 Create a folder to install the environment to. In this example we will use /var/chroot/xenial
 Create a config file for your environment in /etc/schroot/chroot.d/*insert file name*.conf
+
 Write this into the file:
-`
+
+```
 [xenial] #name of environment
 description=Ubuntu xenial 16.04
 directory=/var/chroot/xenial #path to environment
 root-users=*insert your user here* #users who can enter without root
 type=directory
 users=*insert your user here* #users
-`
+
+```
 Now install the environment using debootstrap:
-`
-sudo debootstrap --variant=buildd --arch amd64 xenial /var/chroot/xenial http://mirror.hmc.edu/ubuntu
-`
+
+`sudo debootstrap --variant=buildd --arch amd64 xenial /var/chroot/xenial http://mirror.hmc.edu/ubuntu`
+
 
 You can check if it's configured correctly by calling:
 `schroot -l`
