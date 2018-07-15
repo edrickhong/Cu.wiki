@@ -1,15 +1,10 @@
 This will show how to setup a build environment for the provided build script. The build script uses Ubuntu 16.04 Xenial Xerus. You can use a different distribution environment by changing *xenial* to another Ubuntu version name
 
 First, you will need to install deboostrap and schroot
-
 `sudo apt-get install debootstrap schroot `
-
 Create a folder to install the environment to. In this example we will use /var/chroot/xenial
-
 Create a config file for your environment in /etc/schroot/chroot.d/*insert file name*.conf
-
 Write this into the file:
-
 `
 [xenial] #name of environment
 
