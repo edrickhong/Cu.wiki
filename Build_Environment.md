@@ -12,7 +12,7 @@ Write this into the file:
 
 `
 [xenial] #name of environment
-description=Ubuntu trusty 16.04
+description=Ubuntu xenial 16.04
 directory=/var/chroot/xenial #path to environment
 root-users=*insert your user here* #users who can enter without root
 type=directory
