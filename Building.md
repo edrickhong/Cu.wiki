@@ -34,11 +34,11 @@ When given **<A/B>**, it means to choose either one that is relevant to your cas
 
 * Wayland Dev Headers (Linux)
 
-* Assimp Lib (Linux)
+* Wayland Extension xml for proper wayland windowing support
 
 To install these dependencies on Ubuntu 16.04(Vulkan SDK and git are not included):
 
-`sudo apt-get install cmake libassimp-dev assimp-utils clang libasound2-dev libx11-dev libwayland-client0 libwayland-dev`
+`sudo apt-get install cmake clang libasound2-dev libx11-dev libwayland-client0 libwayland-dev`
 
 # Build Steps
 
@@ -47,7 +47,7 @@ To install these dependencies on Ubuntu 16.04(Vulkan SDK and git are not include
 `git clone https://github.com/edrickhong/Cu`
 
 * Enter the root of the project directory
-* Download the assets from [here](https://drive.google.com/file/d/1l1TXOgOiO2f7MvgEg5Z_g0JwlinsWC7C/view?usp=sharing)
+* Download the assets from [here](https://edrickhong.github.io/Pages/cu_additional.zip)
 * Uncompress the asset file you downloaded. It should contain an **extlib folder**,**rsrc folder** and an **OBJ.comp** file. Move the **rsrc folder** and **extlib folder** to the root of the project
 * Create directories: **Make** and **bin**
 * Make a copy of **RefCMakeLists.txt** and rename it to **CMakeLists.txt**
