@@ -1,3 +1,3 @@
 # Intro
-The engine hinges on dynamic code loading for its for anything dynamic. This means reloading newly compiled game code and game components while the engine is still running. In order to do so, it has to follow a build pipeline which is facilitated by the given build scripts **build_linux.sh** on Linux and **build_win32.bat** on Windows. 
+The engine hinges on dynamic code loading for anything dynamic. This means reloading newly compiled game code and game components while the engine is still running. In order to do so, it has to follow a build pipeline which is facilitated by the given build scripts **build_linux.sh** on Linux and **build_win32.bat** on Windows. 
 I recommend to bind the build script to a key on your go to text editor. 
