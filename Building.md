@@ -65,7 +65,7 @@ To install these dependencies on Ubuntu 16.04(Vulkan SDK and git are not include
 
 **NOTE(Windows):** The provided **build build_win32.bat** file is provided to build the project while the program is running in MSVC. **build_win32.bat** script assumes that Visual Studios is installed in the **default C: drive and directory**. If this is not the case, edit the line with vcvarsall.bat to reflect that of your machine's
 
- **NOTE(Windows):**In order to get the CMDLINE asset importer working, you have to copy **assimp-vc140-mt.dll** to the same directory as the importer executable (**bin\\<Debug/Release>**). **assimp.dll** can be found in the **extlib** folder
+ **NOTE(Windows):** In order to get the CMDLINE asset importer working, you have to copy **assimp-vc140-mt.dll** to the same directory as the importer executable (**bin\\<Debug/Release>**). **assimp.dll** can be found in the **extlib** folder
 
 **NOTE(Windows)**: You will want to change the **Working Directory** of the executable for Visual Studio setups. In your **Solution Explorer**, right click on the solution and select **Properties > Configuration Properties > Debugging > Working Directory**. 
 Change it to **bin\\<Debug/Release>**  
