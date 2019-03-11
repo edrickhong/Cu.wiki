@@ -34,9 +34,11 @@ When given **<A/B>**, it means to choose either one that is relevant to your cas
 
 * Wayland Extension xml for proper wayland windowing support
 
+* glslc compiler
+
 To install these dependencies on Ubuntu 16.04(Vulkan SDK and git are not included):
 
-`sudo apt-get install cmake clang libasound2-dev libx11-dev libwayland-client0 libwayland-dev`
+`sudo apt-get install cmake clang libasound2-dev libx11-dev libwayland-client0 libwayland-dev libxkbcommon-dev`
 
 # Build Steps
 
